@@ -1,0 +1,9 @@
+feature,auc_drop
+glucose,0.1767
+bmi,0.0685
+pregnancies,0.0193
+pedigree,0.0133
+blood_pressure,0.0017
+age,0.001
+skin_thickness,-0.0006
+insulin,-0.0008

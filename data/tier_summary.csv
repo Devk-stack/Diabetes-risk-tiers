@@ -1,0 +1,5 @@
+risk_tier,patients,diabetic_cases,prevalence_pct,avg_glucose,avg_bmi,avg_age
+1 Very high,192,141.0,73.4,160.0,37.3,39.4
+2 High,192,75.0,39.1,124.0,33.9,36.5
+3 Moderate,192,47.0,24.5,110.0,31.6,30.8
+4 Low,192,5.0,2.6,93.0,26.9,26.3
