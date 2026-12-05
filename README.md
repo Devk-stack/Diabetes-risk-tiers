@@ -25,6 +25,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Screen first on glucose and BMI.
 - Validate on the health system's own population before deployment.
 
+> **[Open the live dashboard](https://devk-stack.github.io/Diabetes-risk-tiers/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_risk_tiers.png)
+
 > **Data note:** 768 women of Pima Indian heritage; results do not transfer to other populations without validation. Research dataset, not a clinical tool.
 
 ## How we got there
