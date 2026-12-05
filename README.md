@@ -4,7 +4,6 @@
 
 ![Key chart](charts/01_risk_tiers.png)
 
-
 ## The answer
 **A cross-validated model (AUC 0.84) lets a care team reach 59% of diabetic patients by contacting the top 30% by risk, versus 30% with random contact.**
 
@@ -16,7 +15,7 @@
 
 ![03 drivers](charts/03_drivers.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/Diabetes-risk-tiers/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **The top risk tier has 73% prevalence**, 2.1x the 35% average; the bottom tier has 3%.
@@ -28,10 +27,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Prioritise outreach by risk tier.
 - Screen first on glucose and BMI.
 - Validate on the health system's own population before deployment.
-
-> **[Open the live dashboard](https://devk-stack.github.io/Diabetes-risk-tiers/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_risk_tiers.png)
 
 > **Data note:** 768 women of Pima Indian heritage; results do not transfer to other populations without validation. Research dataset, not a clinical tool.
 
