@@ -1,5 +1,9 @@
 # Diabetes risk stratification: where to focus outreach
 
+> **[Open the live dashboard](https://devk-stack.github.io/Diabetes-risk-tiers/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_risk_tiers.png)
+
 
 ## The answer
 **A cross-validated model (AUC 0.84) lets a care team reach 59% of diabetic patients by contacting the top 30% by risk, versus 30% with random contact.**
