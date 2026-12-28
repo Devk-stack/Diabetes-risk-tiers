@@ -8,7 +8,7 @@ Given routine measurements (glucose, BMI, age, pregnancies, blood pressure, fami
 - **Gradient boosting**: many small decision trees, each fixing the last one's errors; handles missing values natively.
 Several measurements are recorded as 0 when missing (e.g. insulin); we treat those as **missing**, not as real zeros.
 
-## How we test honestly
+## How it is tested
 **5-fold cross-validation** gives every patient a risk score from a model that never saw them. **AUC** measures ranking quality (0.5 coin flip, 1.0 perfect).
 
 ## From score to action: risk tiers
@@ -17,7 +17,7 @@ Patients are ranked by predicted risk and grouped into four equal tiers (Low to 
 ## What drives risk? (permutation importance)
 Shuffle one measurement on held-out patients and see how much accuracy drops. Big drop = important.
 
-## Interview Q&A
+## Questions and limits
 **Why not accuracy?** Classes are imbalanced (35% positive); ranking and capture are more useful.
 **How did you treat missing data?** Zeros in physiological fields are impossible, so treated as missing; boosting handles them, logistic uses median imputation.
 **Limits?** 768 women of Pima heritage; results do not transfer to other populations without validation.

@@ -61,7 +61,7 @@ readme.write(os.path.join(HERE,'README.md'),"Diabetes risk stratification: where
   f"**Data quality matters:** several fields record 0 for missing (insulin missing for {int((d.insulin.isna()).sum())} of {len(d)} patients), handled as missing."],
  ["Prioritise outreach by risk tier.","Screen first on glucose and BMI.","Validate on the health system's own population before deployment."],
  "1. Treat impossible zeros as missing.\n2. Score patients with 5-fold cross-validation (logistic regression vs gradient boosting).\n3. Group by predicted risk into four tiers and compute targeting value with SQL (DuckDB).\n4. Explain drivers with permutation importance (see `ML_EXPLAINED.md`).",
- SRC,[("analysis.py","Pipeline"),("queries.sql","SQL summaries"),("ML_EXPLAINED.md","Plain-English guide + interview Q&A"),("dashboard.html","Interactive dashboard"),("charts/","Three charts"),("excel/","Formula dashboard + native PivotTables"),("data/","Outputs")],
+ SRC,[("analysis.py","Pipeline"),("queries.sql","SQL summaries"),("ML_EXPLAINED.md","Plain-English guide"),("dashboard.html","Interactive dashboard"),("charts/","Three charts"),("excel/","Formula dashboard + native PivotTables"),("data/","Outputs")],
  "pip install pandas scikit-learn matplotlib plotly xlsxwriter duckdb\npython analysis.py",
  caveat="768 women of Pima Indian heritage; results do not transfer to other populations without validation. Research dataset, not a clinical tool.")
 print("DONE")
